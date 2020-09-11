@@ -1,6 +1,6 @@
 Welcome to the Team2SoftwareDevProject wiki!
-# **System Overview**
+# **Project Overview**
 
-# **Required Technology**
+# **Required Techniques/Technologies**
 
 # **Risk Analysis?**
