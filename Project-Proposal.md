@@ -4,6 +4,10 @@ For our we plan to create an AI Pong game. The goal is to provide a fun little g
 
 Our project plans to create a Single-Player version of it, with varying degrees of difficulty. These settings will be "Easy" "Normal" and "Hard." being the highest. For each setting, the higher setting has "smarter" AI.
 # **Required Techniques/Technologies**
+For this implementation of pong, we will be focusing on an ai the learns through a neural network. The network will teach the AI how to play the game and calculate where to move. Potential examples of the search algorithm include Alpha-beta Pruning.
 
+This will mainly be programmed in C# which will cause problems with other platforms that aren’t Windows or have C compatibility. 
+
+This information is subject to change as more research is conducted.
 # **Risk Analysis**
 We are fairly confident that we will be able to complete this project before the semester ends. Our team is dedicated to providing the best result possible and delivering that result by the deadline. AI is a complicated subject but we are confident in our skills and ability to adapt and learn new concepts. Of course since we will be working in C# this will be a windows based application and we will be unable to add any mobile support, however should we have the time this can always be attempted. All 3 of us are very familiar with pong as we are sure most people are. At its core its is not inherently complicated but since AI is a topic we are unfamiliar with, successfully implementing an adaptive AI provides a fun challenge to  conquer. Added risk factors include the fact that our interactions are primarily online, while maybe not a large hindrance as we have many ways to contact and meet with each other it may prove to complicate matters. The most limiting factor in this project will likely be the time constraint, a semester is a shorter of a time frame than some people may realize. We each have our own day to day responsibilities so we must be diligent in our work efforts. However, we believe we will be able to keep each other on track and help each other out when the need arises.
