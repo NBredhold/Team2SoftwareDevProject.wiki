@@ -1,6 +1,6 @@
 Welcome to the Team2SoftwareDevProject wiki!
 # **Project Overview**
-For our we plan to create an AI Pong game. The goal is to provide a fun little game to play while one has some free time before/after/between classes. For our project, we plan to create an AI Pong game. The goal is to provide a fun little game to play while one has some free time before/after/between classes. Pong is a video game released in 1972 in arcades. It's gameplay can be described as a simple form of air-hockey or table tennis. The player(s) have two "paddles" and a ball goes back and forth between them and when the ball passes the paddle, the player on the opposing side scores a point. 
+For our project we plan to create an AI Pong game. The goal is to provide a fun little game to play while one has some free time before/after/between classes. For our project, we plan to create an AI Pong game. The goal is to provide a fun little game to play while one has some free time before/after/between classes. Pong is a video game released in 1972 in arcades. It's gameplay can be described as a simple form of air-hockey or table tennis. The player(s) have two "paddles" and a ball goes back and forth between them and when the ball passes the paddle, the player on the opposing side scores a point. 
 
 Our project plans to create a Single-Player version of it, with varying degrees of difficulty. These settings will be "Easy" "Normal" and "Hard." being the highest. For each setting, the higher setting has "smarter" AI.
 # **Required Techniques/Technologies**
