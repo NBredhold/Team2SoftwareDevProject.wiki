@@ -4,7 +4,7 @@ For our project we plan to create an AI Pong game. The goal is to provide a fun 
 
 Our project plans to create a Single-Player version of it, with varying degrees of difficulty. These settings will be "Easy" "Normal" and "Hard." being the highest. For each setting, the higher setting has "smarter" AI.
 # **Required Techniques/Technologies**
-For this implementation of pong, we will be focusing on an ai the learns through a neural network. The network will teach the AI how to play the game and calculate where to move. Potential examples of the search algorithm include Alpha-beta Pruning.
+For this implementation of pong, we will be focusing on an AI the learns through a neural network. The network will teach the AI how to play the game and calculate where to move. Optimal Neural Network would be an Artificial Neural Network (ANN).
 
 This will mainly be programmed in C# which will cause problems with other platforms that aren’t Windows or have C compatibility. 
 
