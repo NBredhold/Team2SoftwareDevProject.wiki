@@ -7,10 +7,10 @@ Sep 16, 2020
 ### Meeting Summary
 - What have we done?
 
-We have discussed the team project proposal.
+We discussed what we needed to add to our proposal presentation and what we need to do to finish it..
 - What are we working on
 
-We are writing the team project proposal, putting it on GitHub wiki page, and revising it.
+We are creating our project proposal presentation.
 - What do we plan to do next?
 
-We are preparing the team project proposal presentation.
+We are preparing to present the proposal on Monday 9/21.
