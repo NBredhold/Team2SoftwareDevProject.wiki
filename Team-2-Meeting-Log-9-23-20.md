@@ -3,7 +3,7 @@ Sep 23, 2020
 ### Duration
 20 minutes
 ### Absent
--no one
+-Sam
 ### Meeting Summary
 - What have we done?
 
