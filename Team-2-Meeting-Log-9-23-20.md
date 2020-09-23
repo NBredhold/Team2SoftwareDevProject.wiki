@@ -1,5 +1,5 @@
 ### Meeting Date
-Sep 16, 2020
+Sep 23, 2020
 ### Duration
 20 minutes
 ### Absent
