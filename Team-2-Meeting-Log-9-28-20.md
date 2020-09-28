@@ -7,7 +7,7 @@ Sep 28, 2020
 ### Meeting Summary
 - What have we done?
 
-****
+We have created our user stories and begun researching UML diagrams.
 - What are we working on
 
 We are working on planning out our UML Diagram for the team project.
