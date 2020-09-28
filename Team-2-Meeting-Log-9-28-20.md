@@ -10,7 +10,7 @@ Sep 28, 2020
 ****
 - What are we working on
 
-*******
+We are working on planning out our UML Diagram for the team project.
 - What do we plan to do next?
 
-*******
+We are planning to begin work on our code design UML diagram
