@@ -1,4 +1,4 @@
-### Meeting Date
+## Meeting Date
 Sep 16, 2020
 ### Duration
 20 minutes
@@ -15,7 +15,7 @@ We are creating our project proposal presentation.
 
 We are preparing to present the proposal on Monday 9/21.
 
-### Meeting Date
+## Meeting Date
 Sep 23, 2020
 ### Duration
 20 minutes
@@ -32,7 +32,7 @@ We are creating our user stories
 
 We are preparing to begin the code design.
 
-### Meeting Date
+## Meeting Date
 Sep 28, 2020
 ### Duration
 20 minutes
@@ -49,7 +49,7 @@ We are working on planning out our UML Diagram for the team project.
 
 We are planning to begin work on our code design UML diagram.
 
-### Meeting Date
+## Meeting Date
 Sep 30, 2020
 ### Duration
 20 minutes
