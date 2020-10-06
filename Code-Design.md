@@ -3,7 +3,7 @@
 ********
 
 # Classes
-**Scoreboard:** displays and tracks game score
+**Scoreboard:** Displays and tracks game score
 
 
 **Game Environment:** Central hub of the game
