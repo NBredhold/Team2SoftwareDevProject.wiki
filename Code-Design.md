@@ -20,6 +20,35 @@
 ********
 
 # Methods
+**position** 
+
+**getInput()**
+
+**movement()**
+
+**addPoint()**
+
+**setScore()**
+
+**resetScore()**
+
+**startGame()**
+
+**ballControl()**
+
+**displayMenu()**
+
+**displayScore**
+
+**reset()**
+
+**setDifficulty()**
+
+**getScore()**
+
+**neuralNetwork()**
+
+**selectDifficulty()**
 
 ********
 
