@@ -3,6 +3,17 @@
 ********
 
 # Classes
+-Interface- 
+Scoreboard
+
+-Interface-
+Game Environment
+
+
+Difficulty
+
+
+AI
 
 ********
 
