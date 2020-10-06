@@ -1,5 +1,6 @@
 # UML Diagram
 
+![UML Diagram](https://github.com/NBredhold/Team2SoftwareDevProject/issues/4)
 ********
 
 # Classes
