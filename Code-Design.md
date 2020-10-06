@@ -13,6 +13,8 @@ Difficulty
 
 AI
 
+Player Controls
+
 ********
 
 # Methods
