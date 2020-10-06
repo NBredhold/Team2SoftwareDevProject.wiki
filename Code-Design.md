@@ -54,6 +54,10 @@
 
 **selectDifficulty()**
 
+**detectCollision()**
+
+**playSound()**
+
 ********
 
 # UI Design
