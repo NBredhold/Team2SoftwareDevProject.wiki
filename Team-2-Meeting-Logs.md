@@ -65,3 +65,20 @@ We are working on planning out our UML Diagram for the team project.
 - What do we plan to do next?
 
 We are planning to begin work on our code design UML diagram.
+
+## Meeting Date
+Oct 5, 2020
+### Duration
+1 hour 30 minutes
+### Absent
+-No one
+### Meeting Summary
+- What have we done?
+
+We have completed our UML diagram for our PONG Game.
+- What are we working on
+
+We are fine tuning the UML diagram.
+- What do we plan to do next?
+
+Preparing to code.
