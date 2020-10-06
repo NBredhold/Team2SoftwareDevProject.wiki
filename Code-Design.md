@@ -24,39 +24,39 @@
 ********
 
 # Methods
-**position** 
+**position** -- sets the position of the paddles
 
-**getInput()**
+**getInput()** -- gets input of the controller
 
-**movement()**
+**movement()** -- moves the paddle
 
-**addPoint()**
+**addPoint()** -- adds a point once the ball passes a side
 
-**setScore()**
+**setScore()** -- sets the score
 
-**resetScore()**
+**resetScore()** -- resets the score after a game
 
-**startGame()**
+**startGame()** -- starts the game
 
-**ballControl()**
+**ballControl()** -- how the ball moves 
 
-**displayMenu()**
+**displayMenu()** -- displays the main menu
 
-**displayScore**
+**displayScore** -- display for the score
 
-**reset()**
+**reset()** -- resets the program
 
-**setDifficulty()**
+**setDifficulty()** -- sets the game difficulty in the game environment
 
-**getScore()**
+**getScore()** gets the score 
 
-**neuralNetwork()**
+**neuralNetwork()** -- AI's brain's method
 
-**selectDifficulty()**
+**selectDifficulty()** -- selects difficulty in the menu
 
-**detectCollision()**
+**detectCollision()** -- collision of the ball to the wall or paddle
 
-**playSound()**
+**playSound()** -- plays a sound when something occurs
 
 ********
 
