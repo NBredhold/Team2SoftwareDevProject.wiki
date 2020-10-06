@@ -62,5 +62,5 @@
 
 # UI Design
 ![](https://www.funstockretro.co.uk/news/wp-content/uploads/2017/07/Pong-653x400.png)
-![HighScore](https://github.com/NBredhold/Team2SoftwareDevProject/issues/2)
+![HighScore](https://user-images.githubusercontent.com/71141361/95147706-187f4b00-0747-11eb-9267-5d934c17296d.png)
 ![Difficulty](https://github.com/NBredhold/Team2SoftwareDevProject/issues/3#issue-715264526)
