@@ -18,6 +18,9 @@
 
 **Player Controls:** Allows player to control the game paddles 
 
+
+**Sound:** Detects collision to play sound effects
+
 ********
 
 # Methods
