@@ -1,6 +1,6 @@
 # UML Diagram
 
-![UML Diagram](https://github.com/NBredhold/Team2SoftwareDevProject/issues/4)
+![UML Diagram](https://user-images.githubusercontent.com/71141361/95148160-4618c400-0748-11eb-9cc4-f66e52b9e5fd.PNG)
 ********
 
 # Classes
