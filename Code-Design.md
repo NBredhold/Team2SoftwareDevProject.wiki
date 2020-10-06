@@ -3,17 +3,19 @@
 ********
 
 # Classes
-Scoreboard
-
-Game Environment
+**Scoreboard:** displays and tracks game score
 
 
-Difficulty
+**Game Environment:** Central hub of the game
 
 
-AI
+**Difficulty:** Changes how strong the opponent AI is
 
-Player Controls
+
+**AI:** Opponent
+
+
+**Player Controls:** Allows player to control the game paddles 
 
 ********
 
