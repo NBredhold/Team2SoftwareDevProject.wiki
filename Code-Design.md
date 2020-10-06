@@ -3,10 +3,8 @@
 ********
 
 # Classes
--Interface- 
 Scoreboard
 
--Interface-
 Game Environment
 
 
