@@ -7,7 +7,7 @@
 **Scoreboard:** Displays and tracks game score
 
 
-**Game Environment:** Central hub of the game
+**Game Environment:** Central hub of the game, displays menus, player components, and detects collision
 
 
 **Difficulty:** Changes how strong the opponent AI is
@@ -19,7 +19,7 @@
 **Player Controls:** Allows player to control the game paddles 
 
 
-**Sound:** Detects collision to play sound effects
+**Sound:** Plays sound effects
 
 ********
 
