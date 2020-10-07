@@ -48,7 +48,7 @@
 
 **setDifficulty()** -- sets the game difficulty in the game environment
 
-**getScore()** gets the score 
+**getScore()** -- gets the score 
 
 **neuralNetwork()** -- AI's brain's method
 
