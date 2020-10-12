@@ -82,3 +82,20 @@ We are fine tuning the UML diagram.
 - What do we plan to do next?
 
 Preparing to code.
+
+## Meeting Date
+Oct 12, 2020
+### Duration
+20 minutes
+### Absent
+-no one
+### Meeting Summary
+- What have we done?
+
+We discussed how we are going to tackle the phase 1 coding of our project
+- What are we working on
+
+We are beginning to implement our code design in visual studio
+- What do we plan to do next?
+
+We plan to continue working on our code
