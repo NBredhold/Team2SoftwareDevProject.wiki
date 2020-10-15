@@ -99,3 +99,19 @@ We are beginning to implement our code design in visual studio
 - What do we plan to do next?
 
 We plan to continue working on our code
+
+Oct 15, 2020
+### Duration
+15 minutes
+### Absent
+-no one
+### Meeting Summary
+- What have we done?
+
+We continued to discuss how we are going to tackle the phase 1 coding of our project
+- What are we working on
+
+We are beginning to implement our code design in visual studio
+- What do we plan to do next?
+
+We plan to continue working on our code
