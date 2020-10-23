@@ -3,6 +3,10 @@
 ![UML Diagram](https://user-images.githubusercontent.com/71141361/95148363-b4f61d00-0748-11eb-8fff-1bd0ddba0409.png)
 ********
 
+# Component Diagram
+
+********
+
 # Classes
 **Scoreboard:** Displays and tracks game score
 
