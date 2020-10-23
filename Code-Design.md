@@ -5,7 +5,7 @@
 
 # Component Diagram
 
-![Component Diagram](https://github.com/NBredhold/Team2SoftwareDevProject/issues/5#issue-728423993)
+![Component Diagram](https://user-images.githubusercontent.com/71141361/97039812-a07c9780-1532-11eb-8565-0df20bdc94bd.jpeg)
 ********
 
 # Classes
