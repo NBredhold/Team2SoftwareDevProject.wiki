@@ -131,3 +131,19 @@ We are implementing our code design in visual studio
 - What do we plan to do next?
 
 We plan to continue working on our code
+
+Oct 28, 2020
+### Duration
+25 minutes
+### Absent
+-No one
+### Meeting Summary
+- What have we done?
+
+We created the presentation for our phase 1 coding
+- What are we working on
+
+We are fine-tuning the base code in visual studio
+- What do we plan to do next?
+
+We preparing to begin work on the AI that will drive the computer player
